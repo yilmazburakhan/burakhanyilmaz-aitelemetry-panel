@@ -39,7 +39,8 @@
    ```bash
    npm install
 
-   ## 🔗 Submission Links
+
+## 🔗 Submission Links
 
 * **GitHub Repository:** https://github.com/yilmazburakhan/burakhanyilmaz-aitelemetry-panel
 * **YouTube Demo Video:** https://youtu.be/RfPZjGlAOno
